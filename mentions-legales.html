@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+
+  <title>Mentions légales — Axel Lamare</title>
+  <meta name="description" content="Mentions légales du site d’Axel Lamare — Monteur vidéo freelance." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#182a6b" />
+
+  <style>
+  @font-face{font-family:'Montserrat';font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/montserrat-latin.woff2) format('woff2')}
+  @font-face{font-family:'Montserrat';font-style:italic;font-weight:400 800;font-display:swap;src:url(fonts/montserrat-latin-italic.woff2) format('woff2')}
+  </style>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+
+    body{
+      font-family:'Montserrat',Arial,sans-serif;
+      background:
+        linear-gradient(180deg,
+          #233a8f 0%,
+          #182a6b 30%,
+          #0f1f52 60%,
+          #080f2f 100%
+        ),
+        repeating-linear-gradient(45deg,
+          rgba(255,255,255,.02) 0px,
+          rgba(255,255,255,.02) 1px,
+          transparent 1px,
+          transparent 6px
+        );
+      color:#f5f7ff;
+      overflow-x:hidden;
+    }
+
+    body::after{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:2;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E");
+      background-size:160px 160px;
+      mix-blend-mode:overlay;
+      opacity:.18;
+      animation:grainMove 6s steps(10) infinite;
+    }
+
+    @keyframes grainMove{
+      0%{transform:translate(0,0)}
+      20%{transform:translate(-3%,2%)}
+      40%{transform:translate(2%,-2%)}
+      60%{transform:translate(-1%,1%)}
+      80%{transform:translate(1%,-1%)}
+      100%{transform:translate(0,0)}
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      body::after{animation:none;opacity:.12}
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:1;
+      background:radial-gradient(circle at center,
+        rgba(0,0,0,0) 0%,
+        rgba(0,0,0,0) 55%,
+        rgba(0,0,0,.18) 72%,
+        rgba(0,0,0,.35) 100%
+      );
+      mix-blend-mode:multiply;
+    }
+
+    .skip-link{position:absolute;left:-9999px;top:12px;z-index:99999;background:rgba(0,0,0,.75);color:#fff;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);text-decoration:none;letter-spacing:.08em}
+    .skip-link:focus{left:12px}
+
+    .top-nav{position:sticky;top:0;z-index:15000;background:rgba(3,8,24,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .top-nav__inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 16px}
+    .top-nav__brand{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:#fff;text-decoration:none;opacity:.9;white-space:nowrap}
+    .top-nav__links{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:flex-end}
+    .top-nav__links a{color:#fff;text-decoration:none;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;opacity:.62;transition:opacity .25s ease, transform .25s ease}
+    .top-nav__links a:hover{opacity:1;transform:translateY(-1px)}
+
+    .section{
+      position:relative;
+      z-index:3;
+      max-width:1100px;
+      margin:0 auto;
+      padding:70px 18px;
+      text-align:center;
+    }
+
+    h1,h2,h3{color:#f5f7ff;font-weight:800;letter-spacing:.18em}
+
+    h2{
+      font-size:clamp(1.6rem, 3.8vw, 2.3rem);
+      text-transform:uppercase;
+      font-style:italic;
+    }
+
+    p{line-height:1.75}
+
+    .hero-tagline{font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:14px}
+
+    .card{
+      margin:22px auto 0;
+      max-width:860px;
+      text-align:left;
+      padding:18px;
+      border-radius:18px;
+      background:rgba(255,255,255,.05);
+      border:1px solid rgba(255,255,255,.12);
+    }
+
+    .kicker{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-bottom:10px}
+
+    .cta-row{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    .chip{
+      padding:12px 18px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.18);
+      color:#fff;
+      text-decoration:none;
+      font-size:.72rem;
+      letter-spacing:.12em;
+      text-transform:uppercase;
+    }
+
+    .muted{opacity:.7}
+
+    .site-footer{padding:46px 20px 54px;max-width:1000px;margin:0 auto;text-align:center}
+    .footer-line{height:1px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.18),rgba(255,255,255,0));margin-bottom:18px}
+    .footer-small{font-size:.75rem;opacity:.65;line-height:1.6}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#ml">Aller au contenu</a>
+
+  <header class="top-nav">
+    <div class="top-nav__inner">
+      <a class="top-nav__brand" href="index.html#hero">Axel Lamare</a>
+      <nav class="top-nav__links">
+        <a href="index.html#projects">Projets</a>
+        <a href="index.html#pricing">Tarifs</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section" id="ml">
+    <h2>Mentions légales</h2>
+    <p class="hero-tagline">Informations légales & confidentialité</p>
+
+    <div class="card">
+      <div class="kicker">Cadre légal</div>
+      <p>Conformément aux dispositions de la loi n°2004-575 du 21 juin 2004 pour la Confiance dans l’Économie Numérique (LCEN), il est précisé aux utilisateurs l’identité des intervenants du site.</p>
+    </div>
+
+    <div class="card">
+      <div class="kicker">Éditeur du site</div>
+      <p><strong>Nom :</strong> Axel Lamare</p>
+      <p><strong>Statut :</strong> Auto-entrepreneur</p>
+      <p><strong>SIRET :</strong> 99123734800016</p>
+      <p><strong>Adresse :</strong> <span class="muted">Sur demande</span></p>
+      <p><strong>Email :</strong> <a href="mailto:axel.edit4k@gmail.com">axel.edit4k@gmail.com</a></p>
+
+      <div class="cta-row">
+        <a class="chip" href="index.html">Retour au site</a>
+        <a class="chip" href="mailto:axel.edit4k@gmail.com">Envoyer un email</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="kicker">Hébergement</div>
+      <p><strong>Hébergeur :</strong> GitHub, Inc. (GitHub Pages)</p>
+      <p><strong>Adresse :</strong> 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</p>
+    </div>
+
+    <div class="card">
+      <div class="kicker">Données personnelles</div>
+      <p>Le site collecte uniquement les données nécessaires via le contact. Conformément au RGPD, vous disposez d’un droit d’accès, de rectification et de suppression.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-line"></div>
+    <div class="footer-small">
+      © <span id="year"></span> Axel Lamare. Tous droits réservés.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
